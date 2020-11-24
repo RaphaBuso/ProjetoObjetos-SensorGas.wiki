@@ -1,1 +1,0 @@
-Uma breve descrição do funcionamento e uso para quem quiser reproduzir.
