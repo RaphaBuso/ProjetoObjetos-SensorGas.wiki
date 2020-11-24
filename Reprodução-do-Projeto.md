@@ -1,0 +1,1 @@
+Modo de utilização do hardware e software listados nos documentos "Materiais" e "Softwares" para reprodução do projeto.
